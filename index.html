@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+</head>
+<style>
+    body{
+        background-image: url(https://static.vecteezy.com/system/resources/thumbnails/062/472/468/small_2x/black-background-with-light-shining-through-it-free-photo.jpg);
+        background-repeat: no-repeat;
+        background-size: 100% ;
+    }
+#maindiv
+{
+width: 500px;   
+/* border: 1px solid black; */
+margin: auto;
+margin-top: 4%;
+text-align: center;
+}
+ #btn1
+{
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 5%;
+    background-color: aliceblue;
+    color: black;
+}
+#btn2
+{
+    padding: 15px 22px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    display: none;
+    margin-top: 5%;
+        background-color: aliceblue;
+    color: black;
+} 
+#img1{
+     width: 100%;  
+     border-radius: 20px; 
+     box-shadow: 0 10px 30px rgba(242, 239, 239, 0.9);
+    }
+</style>
+<body>
+    
+   <div id="maindiv">
+     <img src="https://wallpaperaccess.com/full/9446801.jpg" id="img1">
+   
+   <button id="btn1" onclick="nextbutton()">Next</button>
+   <button id="btn2" onclick="prevbutton()">Previous</button>
+   </div>
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
